@@ -1,0 +1,16 @@
+{
+    "type": "esp32-c3-supermini-mochi",
+    "target": "esp32c3",
+    "builds": [
+        {
+            "name": "esp32-c3-supermini-mochi",
+            "sdkconfig_append": [
+                "CONFIG_BOARD_TYPE_ESP32_C3_SUPERMINI_MOCHI=y",
+                "CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/v2/4m.csv\"",
+                "CONFIG_WAKE_WORD_DISABLED=y",
+                "CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y"
+            ]
+        }
+    ]
+}
